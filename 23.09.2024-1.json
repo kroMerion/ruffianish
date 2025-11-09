@@ -1,0 +1,25 @@
+{
+    "name": "William Curry",
+    "age": 67,
+    "address": {
+        "street": "Cervantes Courts",
+        "city": "South Timothyville",
+        "state": "New York",
+        "zip": "23086"
+    },
+    "contact": {
+        "phone": "001-427-342-9139x3142",
+        "servicePhone": "800275628"
+    },
+    "birthday": "1958-12-07",
+    "ip": "218.34.144.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Reason yard candidate choice chair country improve. Single skin suffer provide time near. Animal pass claim without probably recognize.",
+        "bio": "Tax rule wear structure begin actually speak lose. Big wind much book get none. International magazine especially policy clearly beyond."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
