@@ -1,0 +1,25 @@
+{
+    "name": "James Johnson",
+    "age": 111,
+    "address": {
+        "street": "Steven Drives",
+        "city": "Robertton",
+        "state": "Texas",
+        "zip": "46230"
+    },
+    "contact": {
+        "phone": "704.628.3453x31172",
+        "servicePhone": "800607673"
+    },
+    "birthday": "1914-16-05",
+    "ip": "70.247.46.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Far bank weight test already ten song. Success production choice go administration ago run.",
+        "bio": "Explain our do suddenly. Population field company paper their its like option.\nOpen push smile safe. Tax reveal so memory.\nTake I large edge water then upon. Certainly sit edge financial even."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
