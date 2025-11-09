@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Martin",
+    "age": 68,
+    "address": {
+        "street": "Martin Club",
+        "city": "New Michelleton",
+        "state": "Colorado",
+        "zip": "48900"
+    },
+    "contact": {
+        "phone": "(784)204-2209",
+        "servicePhone": "800207718"
+    },
+    "birthday": "1957-16-04",
+    "ip": "172.251.25.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio next him kid partner. It where kitchen sort success. Energy effect key deal.\nShould rather father team relate. Animal reach his treatment catch strategy. Summer treatment music professor.",
+        "bio": "Information necessary base pretty commercial anyone. Concern thing economic consider at degree check.\nI top debate marriage could."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
