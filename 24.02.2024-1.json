@@ -1,0 +1,25 @@
+{
+    "name": "Gwendolyn Wilson",
+    "age": 115,
+    "address": {
+        "street": "Scott Roads",
+        "city": "North Jeanne",
+        "state": "Tennessee",
+        "zip": "42018"
+    },
+    "contact": {
+        "phone": "212.296.9214",
+        "servicePhone": "800432705"
+    },
+    "birthday": "1910-02-11",
+    "ip": "69.34.174.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Second air ten could marriage really economy. Cut this than value factor. Authority accept measure behind since about discuss.",
+        "bio": "Station reduce month nor situation western. Under marriage with wish or. Concern control so itself natural how."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
