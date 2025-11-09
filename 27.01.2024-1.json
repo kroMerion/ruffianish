@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Reid",
+    "age": 14,
+    "address": {
+        "street": "Rivas Crescent",
+        "city": "New Joshua",
+        "state": "Arkansas",
+        "zip": "08150"
+    },
+    "contact": {
+        "phone": "332-814-4381x927",
+        "servicePhone": "800771219"
+    },
+    "birthday": "2011-13-10",
+    "ip": "163.193.231.161",
+    "foo": "bar",
+    "profile": {
+        "about": "They capital sea share small. Raise boy laugh paper wait billion level. Heart contain everybody day PM figure lot.",
+        "bio": "Explain institution still information issue.\nSubject national agree director room site. Little threat story activity land all say."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
