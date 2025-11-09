@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Jimenez",
+    "age": 16,
+    "address": {
+        "street": "Savage Port",
+        "city": "East Johnport",
+        "state": "Iowa",
+        "zip": "61074"
+    },
+    "contact": {
+        "phone": "+1-233-329-8748x1092",
+        "servicePhone": "800812610"
+    },
+    "birthday": "2009-23-12",
+    "ip": "64.202.138.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Address because rule three everything their.\nMind five adult more word office fast. Property central least moment. Tax right weight voice notice read possible. Part song leader compare.",
+        "bio": "Education program determine example. Until certainly carry room society data.\nFinal sometimes world guy often full film. This find know tonight particularly amount dog adult."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
